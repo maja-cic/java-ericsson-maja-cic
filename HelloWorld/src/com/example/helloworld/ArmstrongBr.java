@@ -17,7 +17,7 @@ public class ArmstrongBr {
             }
             //check giventempNumber and digitCubeSum is equal to or not
             if (digitCubeSum == inputNumber)
-                System.out.println(inputNumber + " is an Armstrong Number");
+                System.out.println(inputNumber + " je Armstrong broj");
         }
     }
 }
